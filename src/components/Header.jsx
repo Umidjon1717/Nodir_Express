@@ -25,7 +25,7 @@ export default function Header() {
       <div className="wrap bar">
         <Link to="/" className="brand" aria-label={`${company.name} — home`}>
           <b>
-            Nodir <span>Express</span> Inc
+            KOC <span>Logistic</span> LLC
           </b>
           <small>
             USDOT {company.usdot} &nbsp;·&nbsp; MC {company.mc}
