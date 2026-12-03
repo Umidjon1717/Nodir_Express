@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Marketing site for Nodir Express Inc — Power Only / Van freight dispatch.",
+  "description": "Marketing site for KOC Logistic LLC — Power Only / Van freight dispatch.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

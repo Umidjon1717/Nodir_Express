@@ -23,14 +23,14 @@ const ROUTES = {
 };
 
 const TITLES = {
-  "/": "Nodir Express Inc — Power Only & Van Freight Dispatch",
-  "/services": "Services — Nodir Express Inc",
-  "/pay": "Pay & Fees — Nodir Express Inc",
-  "/drivers": "Apply to Drive — Nodir Express Inc",
-  "/about": "About — Nodir Express Inc",
-  "/contact": "Contact — Nodir Express Inc",
-  "/privacy": "Privacy Policy — Nodir Express Inc",
-  "/sms-terms": "SMS Terms & Conditions — Nodir Express Inc",
+  "/": "KOC Logistic LLC — Power Only & Van Freight Dispatch",
+  "/services": "Services — KOC Logistic LLC",
+  "/pay": "Pay & Fees — KOC Logistic LLC",
+  "/drivers": "Apply to Drive — KOC Logistic LLC",
+  "/about": "About — KOC Logistic LLC",
+  "/contact": "Contact — KOC Logistic LLC",
+  "/privacy": "Privacy Policy — KOC Logistic LLC",
+  "/sms-terms": "SMS Terms & Conditions — KOC Logistic LLC",
 };
 
 export default function App() {
@@ -39,7 +39,7 @@ export default function App() {
   const Page = ROUTES[path] || NotFound;
 
   useEffect(() => {
-    document.title = TITLES[path] || "Nodir Express Inc";
+    document.title = TITLES[path] || "KOC Logistic LLC";
   }, [path]);
 
   // On navigation: jump to an in-page anchor (e.g. /services#power-only) if one

@@ -2,16 +2,16 @@
 // Update values here and the whole site follows.
 
 export const company = {
-  name: "Nodir Express Inc",
-  shortName: "Nodir Express",
-  usdot: "4373364",
-  mc: "1713252",
-  email: "nodirexpress@gmail.com",
+  name: "KOC Logistic LLC",
+  shortName: "KOC Logistic",
+  usdot: "3794034",
+  mc: "1362965",
+  email: "koclogistics64@gmail.com",
   phone: "(513) 725-3616",
   phoneHref: "tel:+15137253616",
   smsHref: "sms:+15137253616",
-  addressLines: ["522 Auburn Grove Dr", "Morrow, OH 45152"],
-  city: "Morrow, Ohio",
+  addressLines: ["12108 Sycamore Terrace Dr, Apt B", "Cincinnati, OH 45249"],
+  city: "Cincinnati, Ohio",
   hours: "Dispatch support 7 days a week",
   founded: "2024",
 };
@@ -34,7 +34,7 @@ export const mailto = (subject, fields) => {
   return `mailto:${company.email}?${q}`;
 };
 
-export const quickMailto = mailto("Driver inquiry — Nodir Express Inc", [
+export const quickMailto = mailto("Driver inquiry — KOC Logistic LLC", [
   ["Name", ""],
   ["Driver type (solo/team)", ""],
   ["Truck year", ""],

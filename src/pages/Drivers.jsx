@@ -5,7 +5,7 @@ import { requirements, heroStats } from "../data.js";
 export default function Drivers() {
   return (
     <>
-      <PageHeader eyebrow="Drivers" title="Apply to drive with Nodir Express">
+      <PageHeader eyebrow="Drivers" title="Apply to drive with KOC Logistic">
         Fill this out and your email app opens with everything ready to send. We reply within one
         business day.
       </PageHeader>

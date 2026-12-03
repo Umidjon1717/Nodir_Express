@@ -18,7 +18,7 @@ export default function SmsTerms() {
 
           <h2>Types of SMS Communications</h2>
           <p>
-            If you have consented to receive text messages from NODIR EXPRESS INC, you may receive
+            If you have consented to receive text messages from KOC LOGISTIC LLC, you may receive
             messages related to the following:
           </p>
           <ul>
@@ -28,7 +28,7 @@ export default function SmsTerms() {
           <p>
             Example: &ldquo;Hello, this is a friendly reminder of your upcoming appointment with Dr.
             [Name] at [Location] on [Date] at [Time]. You can reply STOP to opt out of SMS messaging
-            from NODIR EXPRESS INC at any time.&rdquo;
+            from KOC LOGISTIC LLC at any time.&rdquo;
           </p>
 
           <h2>Message Frequency</h2>
@@ -49,7 +49,7 @@ export default function SmsTerms() {
           </p>
 
           <h2>Opt-In Method</h2>
-          <p>You may opt in to receive SMS messages from NODIR EXPRESS INC in the following ways:</p>
+          <p>You may opt in to receive SMS messages from KOC LOGISTIC LLC in the following ways:</p>
           <ul>
             <li>By submitting an online form</li>
           </ul>

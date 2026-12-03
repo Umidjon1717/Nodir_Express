@@ -1,12 +1,12 @@
-# Nodir Express Inc — Website
+# KOC Logistic LLC — Website
 
-Frontend-only marketing site for **Nodir Express Inc** (Power Only / Van freight dispatch).
+Frontend-only marketing site for **KOC Logistic LLC** (Power Only / Van freight dispatch).
 Built with **React 18 + Vite**, no backend, no framework router (a small built-in hash router — see
 [`src/lib/router.jsx`](src/lib/router.jsx)) so it deploys as static files anywhere.
 
-- USDOT 4373364 · MC 1713252
-- 522 Auburn Grove Dr, Morrow, OH 45152
-- (513) 725-3616 · nodirexpress@gmail.com
+- USDOT 3794034 · MC 1362965
+- 12108 Sycamore Terrace Dr, Apt B, Cincinnati, OH 45249
+- (513) 725-3616 · koclogistics64@gmail.com
 
 ## Run it locally
 
