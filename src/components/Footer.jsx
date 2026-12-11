@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="wrap foot-grid">
         <div className="foot-brand">
           <b>
-            KOC <span>Logistic</span> LLC
+            Nodir <span>Express</span> Inc
           </b>
           <p>
             Power Only &amp; Van freight dispatch for owner-operators and CDL drivers. Based in{" "}
